@@ -22,7 +22,11 @@
 <h3 align="center">Contribution Snake</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+  <img
+    src="https://raw.githubusercontent.com/arseniyfedasiuk/arseniyfedasiuk/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="Contribution Snake"
+  />
 </p>
 
 <br/>
