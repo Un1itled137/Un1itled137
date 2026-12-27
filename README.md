@@ -32,9 +32,5 @@
 <br/>
 
 <p align="center">
-  <i>Lost somewhere between code and creativity.</i>
-</p>
-
-<p align="center">
   <sub>© Untitled · 2026</sub>
 </p>
